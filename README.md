@@ -153,8 +153,11 @@ public class MovieController {
 # PUT:
 <img width="1440" height="900" alt="ex04put" src="https://github.com/user-attachments/assets/136863ea-59df-41a9-aa6c-388e10ca543f" />
 
+
 # DELETE:
 <img width="1440" height="900" alt="ex04delete" src="https://github.com/user-attachments/assets/1a0e624a-1e1d-46af-9fcb-ed82a86e31ca" />
 
 # SQL:
 <img width="1440" height="900" alt="ex04sql" src="https://github.com/user-attachments/assets/47a9763e-3879-4f39-8ea4-72802b2539e9" />
+# RESULT
+Thus, the Spring Boot application was successfully developed using Hibernate ORM and MySQL database integration. The Movie details were successfully stored, retrieved, updated, and deleted using REST API endpoints (POST, GET, PUT, and DELETE). Hence, CRUD operations were performed successfully.
